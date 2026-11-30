@@ -1,7 +1,7 @@
 # David Kwon — Operations & AI Implementation Leader
 
 **Bridging field operations, business P&L, and verified AI systems.**  
-Two decades in commercial/industrial construction ($10M–$50M builds, $2B+ EV battery megaprojects) · Three decades in multi-site business operations (0 → 85 retail locations launched, 250+ staff trained, 3x Dealer of the Year).
+Two decades in commercial/industrial construction ($10M–$50M builds, $2B+ EV battery megaprojects) · 25+ years in multi-site business operations (0 → 85 retail locations launched, 250+ staff trained, 3x Dealer of the Year).
 
 > *"They automated the typing. Nobody automated the knowing. I build the guardrails, evals, and verification layer so field and office teams actually trust and run AI on their own."*
 
