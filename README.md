@@ -34,7 +34,7 @@ Core operating rules across every system below:
 ### Real-World Deployment Results
 - **Self-sustaining team adoption:** Introduced AI and a context-preserving folder layout (ICM / `AGENTS.md`) to a team with zero prior AI use; colleagues now independently build and run their own scheduling, office equipment inventory, and branded report/submittal workflows.
 - **Preconstruction velocity:** Compressed full takeoff preparation on $10M–$50M industrial builds from ~1.5 weeks to ~2 days across Div 3/5/7, civil/utility, MEP, and fire suppression.
-- **Compliance & visualization speed:** Located and verified published engineered wind-load specs to assemble a 2-page Florida Panhandle storefront submittal in under 15 minutes (vs. typical 4–6 hours); delivered concrete CY/rebar takeoffs + Blender 3D models in ~1 hour (explicitly holding structural steel open until engineered shop drawings were issued).
+- **Compliance & visualization speed:** Located and verified published engineered wind-load specs to assemble a 2-page Florida Panhandle storefront submittal in 15–30 minutes (vs. typical 4–6 hours); delivered concrete CY/rebar takeoffs + Blender 3D models in 1–2 hours, depending on complexity (explicitly holding structural steel open until engineered shop drawings were issued).
 - **Multi-site P&L & rollout scale:** Built and launched 85 physical AT&T locations, standardized operations and software chain-wide, and trained 250+ frontline employees from scratch.
 
 ---
